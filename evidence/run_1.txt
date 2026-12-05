@@ -1,0 +1,319 @@
+=== IS 1476 automated test suite ===
+
+[1/3] Compiling the application...
+[2/3] Compiling the tests...
+[3/3] Running the tests...
+
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+Registration system running at http://localhost:54602
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:54604
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:54606
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:54608
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:54610
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:54612
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:54614
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+Registration system running at http://localhost:54616
+Term: First Semester 1448 (2026-27)   today: 2026-08-30
+[36m.[0m
+[36m+--[0m [36mJUnit Jupiter[0m [32m[OK][0m
+[36m| +--[0m [36mRegistrationRulesTest[0m [32m[OK][0m
+[36m| | +--[0m [34maStudentWhoHasPassedThePrerequisiteMayRegister()[0m [32m[OK][0m
+[36m| | +--[0m [34maStudentWhoHasNotTakenThePrerequisiteIsRefused()[0m [32m[OK][0m
+[36m| | '--[0m [34msectionsOnDifferentDaysDoNotClash()[0m [32m[OK][0m
+[36m| +--[0m [36mR2_Tests[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_18_Registry_BothPrerequisitesPassed_Registered()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_08_TwoPrerequisites_BothPassed_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_13_TwoPrerequisites_SecondOnPassMarkD_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_06_GradeA_TopOfScale_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_19_Registry_FirstPrerequisiteMissing_RejectedAsPrerequisite()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_02_OnePrerequisite_Passed_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_03_OnePrerequisite_NotTaken_Refused()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_11_TwoPrerequisites_BothMissing_Refused()[0m [32m[OK][0m
+[36m| | +--[0m [31mR2_14_ThreePrerequisites_LastMissing_Refused()[0m [31m[X][0m [31mR2-14: IS1337 (the third prerequisite) is missing ==> expected: <false> but was: <true>[0m
+[36m| | +--[0m [31mR2_12_TwoPrerequisites_FirstPassedSecondGradeF_Refused()[0m [31m[X][0m [31mR2-12: second prerequisite failed (F, added test data) ==> expected: <false> but was: <true>[0m
+[36m| | +--[0m [34mR2_16_MissingList_NamesOnlyTheMissingPrerequisite()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_01_NoPrerequisites_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_15_ThreePrerequisites_AllPassed_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_09_TwoPrerequisites_FirstMissing_Refused()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_04_GradeD_LowestPass_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_05_GradeCPlus_OneStepAboveD_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [34mR2_07_GradeF_BelowPassMark_Refused()[0m [32m[OK][0m
+[36m| | +--[0m [31mR2_10_TwoPrerequisites_SecondMissing_Refused()[0m [31m[X][0m [31mR2-10: IS1130 passed, CS1242 missing; R2.1 requires EVERY prerequisite ==> expected: <false> but was: <true>[0m
+[36m| | +--[0m [31mR2_20_Registry_SecondPrerequisiteMissing_RejectedAsPrerequisite()[0m [31m[X][0m [31mR2-20: CS1242 missing, must be rejected, but got: OK: Registered in IS1220-01 (IS1220). ==> expected: <false> but was: <true>[0m
+[36m| | '--[0m [34mR2_17_MissingList_NamesBothWhenBothMissing()[0m [32m[OK][0m
+[36m| +--[0m [36mR4_Tests[0m [32m[OK][0m
+[36m| | +--[0m [34mR4_04_StartsOneMinuteAfterEnd_NoConflict()[0m [32m[OK][0m
+[36m| | +--[0m [34mR4_13_IdenticalSlots_Conflict()[0m [32m[OK][0m
+[36m| | +--[0m [31mR4_07_EndsExactlyWhenFirstStarts_NoConflict()[0m [31m[X][0m [31mR4-07: B ends exactly when A starts, no conflict (R4.2) ==> expected: <false> but was: <true>[0m
+[36m| | +--[0m [34mR4_14_ConflictOnlyInSecondSlot_Conflict()[0m [32m[OK][0m
+[36m| | +--[0m [31mR4_15_OnlyTouchingSlotsAcrossLists_NoConflict()[0m [31m[X][0m [31mR4-15: back-to-back sections must be allowed ==> expected: <false> but was: <true>[0m
+[36m| | +--[0m [34mR4_12_SecondContainsFirst_Conflict()[0m [32m[OK][0m
+[36m| | +--[0m [34mR4_09_EndsOneMinuteAfterStart_Conflict()[0m [32m[OK][0m
+[36m| | +--[0m [34mR4_03_SameDay_GapBefore_NoConflict()[0m [32m[OK][0m
+[36m| | +--[0m [34mR4_01_DifferentDaySameTime_NoConflict()[0m [32m[OK][0m
+[36m| | +--[0m [34mR4_18_Registry_OverlappingSections_SecondRejectedAsTimeConflict()[0m [32m[OK][0m
+[36m| | +--[0m [34mR4_06_StartsOneMinuteBeforeEnd_Conflict()[0m [32m[OK][0m
+[36m| | +--[0m [31mR4_17_Registry_BackToBackSections_BothAccepted()[0m [31m[X][0m [31mR4-17: back-to-back sections must both be accepted, but got: REJECTED R4-TIME-CONFLICT: Section CS9002-01 (SUN 10:50-11:40) clashes with a section already on your schedule. ==> expected: <true> but was: <false>[0m
+[36m| | +--[0m [34mR4_16_EmptySchedule_NoConflict()[0m [32m[OK][0m
+[36m| | +--[0m [31mR4_05_StartsExactlyWhenFirstEnds_NoConflict()[0m [31m[X][0m [31mR4-05: touching slots do not conflict (R4.2) ==> expected: <false> but was: <true>[0m
+[36m| | +--[0m [34mR4_11_SecondInsideFirst_Conflict()[0m [32m[OK][0m
+[36m| | +--[0m [34mR4_08_EndsOneMinuteBeforeStart_NoConflict()[0m [32m[OK][0m
+[36m| | +--[0m [34mR4_10_PartialOverlap_Conflict()[0m [32m[OK][0m
+[36m| | '--[0m [34mR4_02_SameDay_GapAfter_NoConflict()[0m [32m[OK][0m
+[36m| +--[0m [36mR1_R6_Tests[0m [32m[OK][0m
+[36m| | +--[0m [34mR1_07_WarningStudent_11Credits_InsideBoundary_Accepted()[0m [32m[OK][0m
+[36m| | +--[0m [34mR6_07_CoursePassedWithA_Blocked()[0m [32m[OK][0m
+[36m| | +--[0m [31mR1_14_GraduatingStudent_21Credits_OnBoundary_Accepted()[0m [31m[X][0m [31mR1-14 Failed: 21 credits (on 21 limit) should be accepted ==> expected: <false> but was: <true>[0m
+[36m| | +--[0m [34mR1_05_GpaBoundary_2_00_OnThreshold_GetsLimit18()[0m [32m[OK][0m
+[36m| | +--[0m [34mR6_04_CoursePassedWithDPlus_BoundaryInsideAllowed_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [31mR1_02_RegularStudent_18Credits_OnBoundary_Accepted()[0m [31m[X][0m [31mR1-02 Failed: 18 credits (on 18 limit) should be accepted ==> expected: <false> but was: <true>[0m
+[36m| | +--[0m [34mR1_11_Graduating_113CreditsCompleted_OnBoundary_GetsLimit21()[0m [32m[OK][0m
+[36m| | +--[0m [34mR1_09_WarningStudent_13Credits_OutsideBoundary_Rejected()[0m [32m[OK][0m
+[36m| | +--[0m [34mR6_08_RegistryRegister_BlocksRepeatForGradeC()[0m [32m[OK][0m
+[36m| | +--[0m [34mR1_03_RegularStudent_19Credits_OutsideBoundary_Rejected()[0m [32m[OK][0m
+[36m| | +--[0m [34mR1_04_GpaBoundary_1_99_InsideWarning_GetsLimit12()[0m [32m[OK][0m
+[36m| | +--[0m [34mR6_02_CourseFailedWithF_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [34mR6_01_CourseNeverTaken_Allowed()[0m [32m[OK][0m
+[36m| | +--[0m [34mR1_06_GpaBoundary_2_01_OutsideWarning_GetsLimit18()[0m [32m[OK][0m
+[36m| | +--[0m [34mR1_16_WarningAndGraduating_WarningWins_GetsLimit12()[0m [32m[OK][0m
+[36m| | +--[0m [34mR1_10_NotGraduating_112CreditsCompleted_OutsideBoundary_GetsLimit18()[0m [32m[OK][0m
+[36m| | +--[0m [34mR1_01_RegularStudent_17Credits_InsideBoundary_Accepted()[0m [32m[OK][0m
+[36m| | +--[0m [34mR1_13_GraduatingStudent_20Credits_InsideBoundary_Accepted()[0m [32m[OK][0m
+[36m| | +--[0m [31mR1_08_WarningStudent_12Credits_OnBoundary_Accepted()[0m [31m[X][0m [31mR1-08 Failed: 12 credits (on 12 limit) should be accepted ==> expected: <false> but was: <true>[0m
+[36m| | +--[0m [31mR6_06_CoursePassedWithCPlus_BoundaryJustOutside_Blocked()[0m [31m[X][0m [31mR6-06 Failed: Course passed with C+ must be blocked from repeating (R6.1) ==> expected: <true> but was: <false>[0m
+[36m| | +--[0m [34mR1_12_Graduating_114CreditsCompleted_InsideBoundary_GetsLimit21()[0m [32m[OK][0m
+[36m| | +--[0m [34mR6_05_CoursePassedWithC_BoundaryEdge_Blocked()[0m [32m[OK][0m
+[36m| | +--[0m [34mR1_15_GraduatingStudent_22Credits_OutsideBoundary_Rejected()[0m [32m[OK][0m
+[36m| | '--[0m [34mR6_03_CoursePassedWithD_AllowedToImprove()[0m [32m[OK][0m
+[36m| '--[0m [36mE2E_Tests[0m [32m[OK][0m
+[36m|   +--[0m [31mE2E_07_Add_SecondPrerequisiteMissing_Rejected()[0m [31m[X][0m [31mE2E-07: CS1242 is missing, the add must be rejected (R2.1) ==> expected: <false> but was: <true>[0m
+[36m|   +--[0m [31mE2E_05_Add_BackToBackSection_Accepted()[0m [31m[X][0m [31mE2E-05: back-to-back sections must be allowed (R4.2), notice was: Registration failed. ==> expected: <true> but was: <false>[0m
+[36m|   +--[0m [34mE2E_01_Add_ValidSection_AppearsInScheduleWithCredits()[0m [32m[OK][0m
+[36m|   +--[0m [34mE2E_04_Add_OverlappingSection_Rejected()[0m [32m[OK][0m
+[36m|   +--[0m [34mE2E_03_FullSection_SeatFreedByDrop_IsImmediatelyAvailableToNextStudent()[0m [32m[OK][0m
+[36m|   +--[0m [34mE2E_02_AddDropAdd_SameStudent_SeatReturnedAndSectionAddableAgain()[0m [32m[OK][0m
+[36m|   +--[0m [31mE2E_08_Rejection_MessageTellsStudentWhatIsMissing()[0m [31m[X][0m [31mE2E-08: N1 requires the message to say which requirement was not met, but the screen shows: 'Registration failed.' ==> expected: <true> but was: <false>[0m
+[36m|   '--[0m [31mE2E_06_RejectedAttempt_MustNotChangeSeatCount()[0m [31m[X][0m [31mE2E-06: a rejected registration must not take a seat (R3.3 / seat leak) ==> expected: <18> but was: <19>[0m
+[36m+--[0m [36mJUnit Vintage[0m [32m[OK][0m
+[36m'--[0m [36mJUnit Platform Suite[0m [32m[OK][0m
+
+Failures (??):
+  JUnit Jupiter:R2_Tests:R2_14_ThreePrerequisites_LastMissing_Refused()
+    MethodSource [className = 'R2_Tests', methodName = 'R2_14_ThreePrerequisites_LastMissing_Refused', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R2-14: IS1337 (the third prerequisite) is missing ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       R2_Tests.R2_14_ThreePrerequisites_LastMissing_Refused(R2_Tests.java:145)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R2_Tests:R2_12_TwoPrerequisites_FirstPassedSecondGradeF_Refused()
+    MethodSource [className = 'R2_Tests', methodName = 'R2_12_TwoPrerequisites_FirstPassedSecondGradeF_Refused', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R2-12: second prerequisite failed (F, added test data) ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       R2_Tests.R2_12_TwoPrerequisites_FirstPassedSecondGradeF_Refused(R2_Tests.java:131)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R2_Tests:R2_10_TwoPrerequisites_SecondMissing_Refused()
+    MethodSource [className = 'R2_Tests', methodName = 'R2_10_TwoPrerequisites_SecondMissing_Refused', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R2-10: IS1130 passed, CS1242 missing; R2.1 requires EVERY prerequisite ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       R2_Tests.R2_10_TwoPrerequisites_SecondMissing_Refused(R2_Tests.java:117)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R2_Tests:R2_20_Registry_SecondPrerequisiteMissing_RejectedAsPrerequisite()
+    MethodSource [className = 'R2_Tests', methodName = 'R2_20_Registry_SecondPrerequisiteMissing_RejectedAsPrerequisite', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R2-20: CS1242 missing, must be rejected, but got: OK: Registered in IS1220-01 (IS1220). ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       R2_Tests.R2_20_Registry_SecondPrerequisiteMissing_RejectedAsPrerequisite(R2_Tests.java:210)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R4_Tests:R4_07_EndsExactlyWhenFirstStarts_NoConflict()
+    MethodSource [className = 'R4_Tests', methodName = 'R4_07_EndsExactlyWhenFirstStarts_NoConflict', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R4-07: B ends exactly when A starts, no conflict (R4.2) ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       R4_Tests.R4_07_EndsExactlyWhenFirstStarts_NoConflict(R4_Tests.java:93)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R4_Tests:R4_15_OnlyTouchingSlotsAcrossLists_NoConflict()
+    MethodSource [className = 'R4_Tests', methodName = 'R4_15_OnlyTouchingSlotsAcrossLists_NoConflict', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R4-15: back-to-back sections must be allowed ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       R4_Tests.R4_15_OnlyTouchingSlotsAcrossLists_NoConflict(R4_Tests.java:127)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R4_Tests:R4_17_Registry_BackToBackSections_BothAccepted()
+    MethodSource [className = 'R4_Tests', methodName = 'R4_17_Registry_BackToBackSections_BothAccepted', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R4-17: back-to-back sections must both be accepted, but got: REJECTED R4-TIME-CONFLICT: Section CS9002-01 (SUN 10:50-11:40) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+       R4_Tests.R4_17_Registry_BackToBackSections_BothAccepted(R4_Tests.java:164)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R4_Tests:R4_05_StartsExactlyWhenFirstEnds_NoConflict()
+    MethodSource [className = 'R4_Tests', methodName = 'R4_05_StartsExactlyWhenFirstEnds_NoConflict', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R4-05: touching slots do not conflict (R4.2) ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       R4_Tests.R4_05_StartsExactlyWhenFirstEnds_NoConflict(R4_Tests.java:81)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R1_R6_Tests:R1_14_GraduatingStudent_21Credits_OnBoundary_Accepted()
+    MethodSource [className = 'R1_R6_Tests', methodName = 'R1_14_GraduatingStudent_21Credits_OnBoundary_Accepted', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R1-14 Failed: 21 credits (on 21 limit) should be accepted ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       R1_R6_Tests.R1_14_GraduatingStudent_21Credits_OnBoundary_Accepted(R1_R6_Tests.java:130)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R1_R6_Tests:R1_02_RegularStudent_18Credits_OnBoundary_Accepted()
+    MethodSource [className = 'R1_R6_Tests', methodName = 'R1_02_RegularStudent_18Credits_OnBoundary_Accepted', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R1-02 Failed: 18 credits (on 18 limit) should be accepted ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       R1_R6_Tests.R1_02_RegularStudent_18Credits_OnBoundary_Accepted(R1_R6_Tests.java:40)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R1_R6_Tests:R1_08_WarningStudent_12Credits_OnBoundary_Accepted()
+    MethodSource [className = 'R1_R6_Tests', methodName = 'R1_08_WarningStudent_12Credits_OnBoundary_Accepted', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R1-08 Failed: 12 credits (on 12 limit) should be accepted ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       R1_R6_Tests.R1_08_WarningStudent_12Credits_OnBoundary_Accepted(R1_R6_Tests.java:85)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:R1_R6_Tests:R6_06_CoursePassedWithCPlus_BoundaryJustOutside_Blocked()
+    MethodSource [className = 'R1_R6_Tests', methodName = 'R6_06_CoursePassedWithCPlus_BoundaryJustOutside_Blocked', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: R6-06 Failed: Course passed with C+ must be blocked from repeating (R6.1) ==> expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+       R1_R6_Tests.R6_06_CoursePassedWithCPlus_BoundaryJustOutside_Blocked(R1_R6_Tests.java:196)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:E2E_Tests:E2E_07_Add_SecondPrerequisiteMissing_Rejected()
+    MethodSource [className = 'E2E_Tests', methodName = 'E2E_07_Add_SecondPrerequisiteMissing_Rejected', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: E2E-07: CS1242 is missing, the add must be rejected (R2.1) ==> expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+       E2E_Tests.E2E_07_Add_SecondPrerequisiteMissing_Rejected(E2E_Tests.java:179)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:E2E_Tests:E2E_05_Add_BackToBackSection_Accepted()
+    MethodSource [className = 'E2E_Tests', methodName = 'E2E_05_Add_BackToBackSection_Accepted', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: E2E-05: back-to-back sections must be allowed (R4.2), notice was: Registration failed. ==> expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+       E2E_Tests.E2E_05_Add_BackToBackSection_Accepted(E2E_Tests.java:154)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:E2E_Tests:E2E_08_Rejection_MessageTellsStudentWhatIsMissing()
+    MethodSource [className = 'E2E_Tests', methodName = 'E2E_08_Rejection_MessageTellsStudentWhatIsMissing', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: E2E-08: N1 requires the message to say which requirement was not met, but the screen shows: 'Registration failed.' ==> expected: <true> but was: <false>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+       org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+       org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+       E2E_Tests.E2E_08_Rejection_MessageTellsStudentWhatIsMissing(E2E_Tests.java:190)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+  JUnit Jupiter:E2E_Tests:E2E_06_RejectedAttempt_MustNotChangeSeatCount()
+    MethodSource [className = 'E2E_Tests', methodName = 'E2E_06_RejectedAttempt_MustNotChangeSeatCount', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: E2E-06: a rejected registration must not take a seat (R3.3 / seat leak) ==> expected: <18> but was: <19>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+       E2E_Tests.E2E_06_RejectedAttempt_MustNotChangeSeatCount(E2E_Tests.java:166)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+
+Test run finished after ??? ms
+[         ? containers found      ]
+[         ? containers skipped    ]
+[         ? containers started    ]
+[         ? containers aborted    ]
+[         ? containers successful ]
+[         ? containers failed     ]
+[        ?? tests found           ]
+[         ? tests skipped         ]
+[        ?? tests started         ]
+[         ? tests aborted         ]
+[        ?? tests successful      ]
+[        ?? tests failed          ]
+
+
+Some tests failed. This is expected: the application contains defects, see the defect log D5.
+XML reports saved in the reports folder.

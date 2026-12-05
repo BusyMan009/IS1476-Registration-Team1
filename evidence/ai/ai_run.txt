@@ -1,0 +1,202 @@
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+.
++-- JUnit Jupiter [OK]
+| '-- MeetingTimeConflictTest [OK]
+|   +-- R4.1 RegistrationRules.hasTimeConflict [OK]
+|   | +-- proposed slot fully inside scheduled slot conflicts [OK]
+|   | +-- conflict is found with a later scheduled slot, not only the first [OK]
+|   | +-- same weekdays, different times -> no conflict [OK]
+|   | +-- conflict check is symmetric in scheduled/proposed [OK]
+|   | +-- back-to-back (proposed ends when scheduled begins) is allowed [X] expected: <false> but was: <true>
+|   | +-- proposed section with no meeting times never conflicts [OK]
+|   | +-- back-to-back (proposed begins when scheduled ends) is allowed [X] expected: <false> but was: <true>
+|   | +-- empty schedule never conflicts [OK]
+|   | +-- repeated calls give the same answer [OK]
+|   | +-- scheduled slot fully inside proposed slot conflicts [OK]
+|   | +-- multi-day section: only one of several slots conflicts -> conflict [OK]
+|   | +-- multi-day sections with no overlapping slots -> no conflict [X] expected: <false> but was: <true>
+|   | +-- same time on different days is allowed [OK]
+|   | +-- conflict is found with a later proposed slot, not only the first [OK]
+|   | +-- partial overlap on same day conflicts [OK]
+|   | +-- input lists are not modified [OK]
+|   | +-- identical single slot conflicts [OK]
+|   | +-- both lists empty -> no conflict [OK]
+|   | '-- same day with a gap is allowed [OK]
+|   '-- R4.2 MeetingTime.overlaps [OK]
+|     +-- back-to-back: first ends exactly when second begins -> no overlap [X] expected: <false> but was: <true>
+|     +-- slots at start and end of day behave correctly [X] expected: <false> but was: <true>
+|     +-- large gap on same day -> no overlap [OK]
+|     +-- a slot overlaps itself [OK]
+|     +-- other starts inside this slot (partial overlap) [OK]
+|     +-- other ends inside this slot (partial overlap) [OK]
+|     +-- overlapTable(String, String, boolean) [OK]
+|     | +-- SUN 09:00-09:50 overlaps SUN 09:00-09:50 == true [OK]
+|     | +-- SUN 09:00-09:50 overlaps SUN 09:49-10:40 == true [OK]
+|     | +-- SUN 09:00-09:50 overlaps SUN 09:50-10:40 == false [X] expected: <false> but was: <true>
+|     | +-- SUN 09:00-09:50 overlaps SUN 08:10-09:00 == false [X] expected: <false> but was: <true>
+|     | +-- SUN 09:00-09:50 overlaps SUN 08:10-09:01 == true [OK]
+|     | +-- SUN 09:00-09:50 overlaps MON 09:00-09:50 == false [OK]
+|     | +-- MON 10:00-12:00 overlaps MON 10:30-11:00 == true [OK]
+|     | '-- MON 10:00-12:00 overlaps MON 12:00-13:00 == false [X] expected: <false> but was: <true>
+|     +-- one slot fully contains the other [OK]
+|     +-- identical times on different days -> no overlap [OK]
+|     +-- overlapIsSymmetric(String, String) [OK]
+|     | +-- symmetry: SUN 09:00-09:50 vs SUN 09:30-10:30 [OK]
+|     | +-- symmetry: SUN 09:00-09:50 vs SUN 09:50-10:40 [OK]
+|     | +-- symmetry: SUN 09:00-09:50 vs MON 09:00-09:50 [OK]
+|     | +-- symmetry: TUE 08:00-12:00 vs TUE 09:00-10:00 [OK]
+|     | '-- symmetry: TUE 08:00-09:00 vs TUE 13:00-14:00 [OK]
+|     +-- back-to-back: second ends exactly when first begins -> no overlap [X] expected: <false> but was: <true>
+|     +-- one-minute overlap is a conflict [OK]
+|     +-- same start, different end overlaps [OK]
+|     +-- one-minute gap -> no overlap [OK]
+|     +-- same end, different start overlaps [OK]
+|     +-- overlapping times on different days -> no overlap [OK]
+|     '-- identical slots overlap [OK]
++-- JUnit Vintage [OK]
+'-- JUnit Platform Suite [OK]
+
+Failures (9):
+  JUnit Jupiter:MeetingTimeConflictTest:R4.1 RegistrationRules.hasTimeConflict:back-to-back (proposed ends when scheduled begins) is allowed
+    MethodSource [className = 'MeetingTimeConflictTest$HasTimeConflictTests', methodName = 'backToBackProposedBefore', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       MeetingTimeConflictTest$HasTimeConflictTests.backToBackProposedBefore(MeetingTimeConflictTest.java:233)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       [...]
+  JUnit Jupiter:MeetingTimeConflictTest:R4.1 RegistrationRules.hasTimeConflict:back-to-back (proposed begins when scheduled ends) is allowed
+    MethodSource [className = 'MeetingTimeConflictTest$HasTimeConflictTests', methodName = 'backToBackProposedAfter', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       MeetingTimeConflictTest$HasTimeConflictTests.backToBackProposedAfter(MeetingTimeConflictTest.java:225)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       [...]
+  JUnit Jupiter:MeetingTimeConflictTest:R4.1 RegistrationRules.hasTimeConflict:multi-day sections with no overlapping slots -> no conflict
+    MethodSource [className = 'MeetingTimeConflictTest$HasTimeConflictTests', methodName = 'multiDayNoConflict', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       MeetingTimeConflictTest$HasTimeConflictTests.multiDayNoConflict(MeetingTimeConflictTest.java:281)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       [...]
+  JUnit Jupiter:MeetingTimeConflictTest:R4.2 MeetingTime.overlaps:back-to-back: first ends exactly when second begins -> no overlap
+    MethodSource [className = 'MeetingTimeConflictTest$OverlapsTests', methodName = 'backToBackFirstThenSecond', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       MeetingTimeConflictTest$OverlapsTests.backToBackFirstThenSecond(MeetingTimeConflictTest.java:92)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       [...]
+  JUnit Jupiter:MeetingTimeConflictTest:R4.2 MeetingTime.overlaps:slots at start and end of day behave correctly
+    MethodSource [className = 'MeetingTimeConflictTest$OverlapsTests', methodName = 'dayBoundaries', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       MeetingTimeConflictTest$OverlapsTests.dayBoundaries(MeetingTimeConflictTest.java:130)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       [...]
+  JUnit Jupiter:MeetingTimeConflictTest:R4.2 MeetingTime.overlaps:overlapTable(String, String, boolean):SUN 09:00-09:50 overlaps SUN 09:50-10:40 == false
+    MethodSource [className = 'MeetingTimeConflictTest$OverlapsTests', methodName = 'overlapTable', methodParameterTypes = 'java.lang.String, java.lang.String, boolean']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+       MeetingTimeConflictTest$OverlapsTests.overlapTable(MeetingTimeConflictTest.java:146)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+       java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:212)
+       [...]
+  JUnit Jupiter:MeetingTimeConflictTest:R4.2 MeetingTime.overlaps:overlapTable(String, String, boolean):SUN 09:00-09:50 overlaps SUN 08:10-09:00 == false
+    MethodSource [className = 'MeetingTimeConflictTest$OverlapsTests', methodName = 'overlapTable', methodParameterTypes = 'java.lang.String, java.lang.String, boolean']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+       MeetingTimeConflictTest$OverlapsTests.overlapTable(MeetingTimeConflictTest.java:146)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+       java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:212)
+       [...]
+  JUnit Jupiter:MeetingTimeConflictTest:R4.2 MeetingTime.overlaps:overlapTable(String, String, boolean):MON 10:00-12:00 overlaps MON 12:00-13:00 == false
+    MethodSource [className = 'MeetingTimeConflictTest$OverlapsTests', methodName = 'overlapTable', methodParameterTypes = 'java.lang.String, java.lang.String, boolean']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+       org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+       org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+       MeetingTimeConflictTest$OverlapsTests.overlapTable(MeetingTimeConflictTest.java:146)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+       java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:212)
+       [...]
+  JUnit Jupiter:MeetingTimeConflictTest:R4.2 MeetingTime.overlaps:back-to-back: second ends exactly when first begins -> no overlap
+    MethodSource [className = 'MeetingTimeConflictTest$OverlapsTests', methodName = 'backToBackSecondThenFirst', methodParameterTypes = '']
+    => org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+       org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+       org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+       org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+       org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:31)
+       org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:231)
+       MeetingTimeConflictTest$OverlapsTests.backToBackSecondThenFirst(MeetingTimeConflictTest.java:98)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+       [...]
+
+Test run finished after 194 ms
+[         8 containers found      ]
+[         0 containers skipped    ]
+[         8 containers started    ]
+[         0 containers aborted    ]
+[         8 containers successful ]
+[         0 containers failed     ]
+[        47 tests found           ]
+[         0 tests skipped         ]
+[        47 tests started         ]
+[         0 tests aborted         ]
+[        38 tests successful      ]
+[         9 tests failed          ]
+

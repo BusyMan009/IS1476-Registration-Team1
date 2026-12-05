@@ -1,0 +1,678 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="JUnit Jupiter" tests="73" skipped="0" failures="16" errors="0" time="0.413" hostname="DESKTOP-S8URRGA" timestamp="2026-12-05T22:15:50">
+<properties>
+<property name="file.encoding" value="UTF-8"/>
+<property name="file.separator" value="\"/>
+<property name="java.class.path" value="junit-platform-console-standalone.jar"/>
+<property name="java.class.version" value="66.0"/>
+<property name="java.home" value="C:\Program Files\Java\jdk-22"/>
+<property name="java.io.tmpdir" value="C:\Users\ROIG1\AppData\Local\Temp\"/>
+<property name="java.library.path" value="C:\Program Files\Java\jdk-22\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\app\ROIG1\product\21c\dbhomeXE\bin;C:\Python313\Scripts\;C:\Python313\;C:\Program Files (x86)\Razer Chroma SDK\bin;C:\Program Files\Razer Chroma SDK\bin;C:\Program Files (x86)\Razer\ChromaBroadcast\bin;C:\Program Files\Razer\ChromaBroadcast\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Windows\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps;C:\Users\ROIG1\AppData\Local\Microsoft\WindowsApps;C:\Users\ROIG1\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Program Files\cursor\resources\app\bin;C:\Program Files (x86)\Razer Chr;C:\Users\ROIG1\Desktop\ffmpeg-8.1-essentials_build\bin;C:\Program Files\nodejs\;C:\app\ROIG1\product\21c\dbhomeXE\bin;C:\Python313\Scripts\;C:\Python313\;C:\Program Files (x86)\Razer Chroma SDK\bin;C:\Program Files\Razer Chroma SDK\bin;C:\Program Files (x86)\Razer\ChromaBroadcast\bin;C:\Program Files\Razer\ChromaBroadcast\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Windows\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps;C:\Users\ROIG1\AppData\Local\Microsoft\WindowsApps;C:\Users\ROIG1\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\cursor\resources\app\bin;C:\app\ROIG1\product\21c\dbhomeXE\bin;C:\Python313\Scripts\;C:\Python313\;C:\Program Files (x86)\Razer Chr;C:\Users\ROIG1\AppData\Roaming\npm;C:\Users\ROIG1\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\ROIG1\.lmstudio\bin;c:\Users\ROIG1\.vscode\extensions\vscjava.vscode-java-debug-0.60.0\bundled\scripts\noConfigScripts;."/>
+<property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+<property name="java.runtime.version" value="22.0.2+9-70"/>
+<property name="java.specification.name" value="Java Platform API Specification"/>
+<property name="java.specification.vendor" value="Oracle Corporation"/>
+<property name="java.specification.version" value="22"/>
+<property name="java.vendor" value="Oracle Corporation"/>
+<property name="java.vendor.url" value="https://java.oracle.com/"/>
+<property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+<property name="java.version" value="22.0.2"/>
+<property name="java.version.date" value="2024-07-16"/>
+<property name="java.vm.compressedOopsMode" value="Zero based"/>
+<property name="java.vm.info" value="mixed mode, sharing"/>
+<property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+<property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+<property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+<property name="java.vm.specification.version" value="22"/>
+<property name="java.vm.vendor" value="Oracle Corporation"/>
+<property name="java.vm.version" value="22.0.2+9-70"/>
+<property name="jdk.debug" value="release"/>
+<property name="line.separator" value="
+"/>
+<property name="native.encoding" value="Cp1252"/>
+<property name="os.arch" value="amd64"/>
+<property name="os.name" value="Windows 10"/>
+<property name="os.version" value="10.0"/>
+<property name="path.separator" value=";"/>
+<property name="stderr.encoding" value="Cp1252"/>
+<property name="stdout.encoding" value="Cp1252"/>
+<property name="sun.arch.data.model" value="64"/>
+<property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-22\bin"/>
+<property name="sun.cpu.endian" value="little"/>
+<property name="sun.cpu.isalist" value="amd64"/>
+<property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+<property name="sun.java.command" value="junit-platform-console-standalone.jar execute -cp out;out-tests --scan-class-path out-tests --reports-dir=reports"/>
+<property name="sun.java.launcher" value="SUN_STANDARD"/>
+<property name="sun.jnu.encoding" value="Cp1252"/>
+<property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+<property name="sun.os.patch.level" value=""/>
+<property name="user.country" value="SA"/>
+<property name="user.country.format" value="US"/>
+<property name="user.dir" value="C:\Users\ROIG1\Desktop\IS1476_Project and Assignment Requirements\05_IS1476_Registration_System\StudentRegistration_student_build"/>
+<property name="user.home" value="C:\Users\ROIG1"/>
+<property name="user.language" value="ar"/>
+<property name="user.language.format" value="en"/>
+<property name="user.name" value="ROIG1"/>
+<property name="user.script" value=""/>
+<property name="user.timezone" value="Asia/Riyadh"/>
+<property name="user.variant" value=""/>
+</properties>
+<testcase name="R2_02_OnePrerequisite_Passed_Allowed()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_02_OnePrerequisite_Passed_Allowed()]
+display-name: R2_02_OnePrerequisite_Passed_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="R2_05_GradeCPlus_OneStepAboveD_Allowed()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_05_GradeCPlus_OneStepAboveD_Allowed()]
+display-name: R2_05_GradeCPlus_OneStepAboveD_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="R4_14_ConflictOnlyInSecondSlot_Conflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_14_ConflictOnlyInSecondSlot_Conflict()]
+display-name: R4_14_ConflictOnlyInSecondSlot_Conflict()
+]]></system-out>
+</testcase>
+<testcase name="R6_04_CoursePassedWithDPlus_BoundaryInsideAllowed_Allowed()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R6_04_CoursePassedWithDPlus_BoundaryInsideAllowed_Allowed()]
+display-name: R6_04_CoursePassedWithDPlus_BoundaryInsideAllowed_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="E2E_04_Add_OverlappingSection_Rejected()" classname="E2E_Tests" time="0.012">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:E2E_Tests]/[method:E2E_04_Add_OverlappingSection_Rejected()]
+display-name: E2E_04_Add_OverlappingSection_Rejected()
+]]></system-out>
+</testcase>
+<testcase name="aStudentWhoHasPassedThePrerequisiteMayRegister()" classname="RegistrationRulesTest" time="0.011">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:RegistrationRulesTest]/[method:aStudentWhoHasPassedThePrerequisiteMayRegister()]
+display-name: aStudentWhoHasPassedThePrerequisiteMayRegister()
+]]></system-out>
+</testcase>
+<testcase name="R1_12_Graduating_114CreditsCompleted_InsideBoundary_GetsLimit21()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_12_Graduating_114CreditsCompleted_InsideBoundary_GetsLimit21()]
+display-name: R1_12_Graduating_114CreditsCompleted_InsideBoundary_GetsLimit21()
+]]></system-out>
+</testcase>
+<testcase name="R6_03_CoursePassedWithD_AllowedToImprove()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R6_03_CoursePassedWithD_AllowedToImprove()]
+display-name: R6_03_CoursePassedWithD_AllowedToImprove()
+]]></system-out>
+</testcase>
+<testcase name="R2_17_MissingList_NamesBothWhenBothMissing()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_17_MissingList_NamesBothWhenBothMissing()]
+display-name: R2_17_MissingList_NamesBothWhenBothMissing()
+]]></system-out>
+</testcase>
+<testcase name="R2_07_GradeF_BelowPassMark_Refused()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_07_GradeF_BelowPassMark_Refused()]
+display-name: R2_07_GradeF_BelowPassMark_Refused()
+]]></system-out>
+</testcase>
+<testcase name="R4_05_StartsExactlyWhenFirstEnds_NoConflict()" classname="R4_Tests" time="0">
+<failure message="R4-05: touching slots do not conflict (R4.2) ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-05: touching slots do not conflict (R4.2) ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R4_Tests.R4_05_StartsExactlyWhenFirstEnds_NoConflict(R4_Tests.java:81)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_05_StartsExactlyWhenFirstEnds_NoConflict()]
+display-name: R4_05_StartsExactlyWhenFirstEnds_NoConflict()
+]]></system-out>
+</testcase>
+<testcase name="E2E_06_RejectedAttempt_MustNotChangeSeatCount()" classname="E2E_Tests" time="0.018">
+<failure message="E2E-06: a rejected registration must not take a seat (R3.3 / seat leak) ==&gt; expected: &lt;18&gt; but was: &lt;19&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-06: a rejected registration must not take a seat (R3.3 / seat leak) ==> expected: <18> but was: <19>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at E2E_Tests.E2E_06_RejectedAttempt_MustNotChangeSeatCount(E2E_Tests.java:166)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:E2E_Tests]/[method:E2E_06_RejectedAttempt_MustNotChangeSeatCount()]
+display-name: E2E_06_RejectedAttempt_MustNotChangeSeatCount()
+]]></system-out>
+</testcase>
+<testcase name="R1_15_GraduatingStudent_22Credits_OutsideBoundary_Rejected()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_15_GraduatingStudent_22Credits_OutsideBoundary_Rejected()]
+display-name: R1_15_GraduatingStudent_22Credits_OutsideBoundary_Rejected()
+]]></system-out>
+</testcase>
+<testcase name="R2_03_OnePrerequisite_NotTaken_Refused()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_03_OnePrerequisite_NotTaken_Refused()]
+display-name: R2_03_OnePrerequisite_NotTaken_Refused()
+]]></system-out>
+</testcase>
+<testcase name="R2_11_TwoPrerequisites_BothMissing_Refused()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_11_TwoPrerequisites_BothMissing_Refused()]
+display-name: R2_11_TwoPrerequisites_BothMissing_Refused()
+]]></system-out>
+</testcase>
+<testcase name="R4_02_SameDay_GapAfter_NoConflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_02_SameDay_GapAfter_NoConflict()]
+display-name: R4_02_SameDay_GapAfter_NoConflict()
+]]></system-out>
+</testcase>
+<testcase name="R6_01_CourseNeverTaken_Allowed()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R6_01_CourseNeverTaken_Allowed()]
+display-name: R6_01_CourseNeverTaken_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="E2E_05_Add_BackToBackSection_Accepted()" classname="E2E_Tests" time="0.013">
+<failure message="E2E-05: back-to-back sections must be allowed (R4.2), notice was: Registration failed. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-05: back-to-back sections must be allowed (R4.2), notice was: Registration failed. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at E2E_Tests.E2E_05_Add_BackToBackSection_Accepted(E2E_Tests.java:154)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:E2E_Tests]/[method:E2E_05_Add_BackToBackSection_Accepted()]
+display-name: E2E_05_Add_BackToBackSection_Accepted()
+]]></system-out>
+</testcase>
+<testcase name="R2_01_NoPrerequisites_Allowed()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_01_NoPrerequisites_Allowed()]
+display-name: R2_01_NoPrerequisites_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="R4_15_OnlyTouchingSlotsAcrossLists_NoConflict()" classname="R4_Tests" time="0">
+<failure message="R4-15: back-to-back sections must be allowed ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-15: back-to-back sections must be allowed ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R4_Tests.R4_15_OnlyTouchingSlotsAcrossLists_NoConflict(R4_Tests.java:127)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_15_OnlyTouchingSlotsAcrossLists_NoConflict()]
+display-name: R4_15_OnlyTouchingSlotsAcrossLists_NoConflict()
+]]></system-out>
+</testcase>
+<testcase name="R2_10_TwoPrerequisites_SecondMissing_Refused()" classname="R2_Tests" time="0">
+<failure message="R2-10: IS1130 passed, CS1242 missing; R2.1 requires EVERY prerequisite ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R2-10: IS1130 passed, CS1242 missing; R2.1 requires EVERY prerequisite ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R2_Tests.R2_10_TwoPrerequisites_SecondMissing_Refused(R2_Tests.java:117)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_10_TwoPrerequisites_SecondMissing_Refused()]
+display-name: R2_10_TwoPrerequisites_SecondMissing_Refused()
+]]></system-out>
+</testcase>
+<testcase name="R6_06_CoursePassedWithCPlus_BoundaryJustOutside_Blocked()" classname="R1_R6_Tests" time="0">
+<failure message="R6-06 Failed: Course passed with C+ must be blocked from repeating (R6.1) ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R6-06 Failed: Course passed with C+ must be blocked from repeating (R6.1) ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at R1_R6_Tests.R6_06_CoursePassedWithCPlus_BoundaryJustOutside_Blocked(R1_R6_Tests.java:196)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R6_06_CoursePassedWithCPlus_BoundaryJustOutside_Blocked()]
+display-name: R6_06_CoursePassedWithCPlus_BoundaryJustOutside_Blocked()
+]]></system-out>
+</testcase>
+<testcase name="R4_13_IdenticalSlots_Conflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_13_IdenticalSlots_Conflict()]
+display-name: R4_13_IdenticalSlots_Conflict()
+]]></system-out>
+</testcase>
+<testcase name="R6_05_CoursePassedWithC_BoundaryEdge_Blocked()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R6_05_CoursePassedWithC_BoundaryEdge_Blocked()]
+display-name: R6_05_CoursePassedWithC_BoundaryEdge_Blocked()
+]]></system-out>
+</testcase>
+<testcase name="R1_16_WarningAndGraduating_WarningWins_GetsLimit12()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_16_WarningAndGraduating_WarningWins_GetsLimit12()]
+display-name: R1_16_WarningAndGraduating_WarningWins_GetsLimit12()
+]]></system-out>
+</testcase>
+<testcase name="R2_18_Registry_BothPrerequisitesPassed_Registered()" classname="R2_Tests" time="0.005">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_18_Registry_BothPrerequisitesPassed_Registered()]
+display-name: R2_18_Registry_BothPrerequisitesPassed_Registered()
+]]></system-out>
+</testcase>
+<testcase name="R1_08_WarningStudent_12Credits_OnBoundary_Accepted()" classname="R1_R6_Tests" time="0">
+<failure message="R1-08 Failed: 12 credits (on 12 limit) should be accepted ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R1-08 Failed: 12 credits (on 12 limit) should be accepted ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R1_R6_Tests.R1_08_WarningStudent_12Credits_OnBoundary_Accepted(R1_R6_Tests.java:85)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_08_WarningStudent_12Credits_OnBoundary_Accepted()]
+display-name: R1_08_WarningStudent_12Credits_OnBoundary_Accepted()
+]]></system-out>
+</testcase>
+<testcase name="R4_07_EndsExactlyWhenFirstStarts_NoConflict()" classname="R4_Tests" time="0">
+<failure message="R4-07: B ends exactly when A starts, no conflict (R4.2) ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-07: B ends exactly when A starts, no conflict (R4.2) ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R4_Tests.R4_07_EndsExactlyWhenFirstStarts_NoConflict(R4_Tests.java:93)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_07_EndsExactlyWhenFirstStarts_NoConflict()]
+display-name: R4_07_EndsExactlyWhenFirstStarts_NoConflict()
+]]></system-out>
+</testcase>
+<testcase name="R1_07_WarningStudent_11Credits_InsideBoundary_Accepted()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_07_WarningStudent_11Credits_InsideBoundary_Accepted()]
+display-name: R1_07_WarningStudent_11Credits_InsideBoundary_Accepted()
+]]></system-out>
+</testcase>
+<testcase name="R4_10_PartialOverlap_Conflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_10_PartialOverlap_Conflict()]
+display-name: R4_10_PartialOverlap_Conflict()
+]]></system-out>
+</testcase>
+<testcase name="R2_09_TwoPrerequisites_FirstMissing_Refused()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_09_TwoPrerequisites_FirstMissing_Refused()]
+display-name: R2_09_TwoPrerequisites_FirstMissing_Refused()
+]]></system-out>
+</testcase>
+<testcase name="R2_20_Registry_SecondPrerequisiteMissing_RejectedAsPrerequisite()" classname="R2_Tests" time="0">
+<failure message="R2-20: CS1242 missing, must be rejected, but got: OK: Registered in IS1220-01 (IS1220). ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R2-20: CS1242 missing, must be rejected, but got: OK: Registered in IS1220-01 (IS1220). ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R2_Tests.R2_20_Registry_SecondPrerequisiteMissing_RejectedAsPrerequisite(R2_Tests.java:210)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_20_Registry_SecondPrerequisiteMissing_RejectedAsPrerequisite()]
+display-name: R2_20_Registry_SecondPrerequisiteMissing_RejectedAsPrerequisite()
+]]></system-out>
+</testcase>
+<testcase name="R4_17_Registry_BackToBackSections_BothAccepted()" classname="R4_Tests" time="0">
+<failure message="R4-17: back-to-back sections must both be accepted, but got: REJECTED R4-TIME-CONFLICT: Section CS9002-01 (SUN 10:50-11:40) clashes with a section already on your schedule. ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R4-17: back-to-back sections must both be accepted, but got: REJECTED R4-TIME-CONFLICT: Section CS9002-01 (SUN 10:50-11:40) clashes with a section already on your schedule. ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at R4_Tests.R4_17_Registry_BackToBackSections_BothAccepted(R4_Tests.java:164)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_17_Registry_BackToBackSections_BothAccepted()]
+display-name: R4_17_Registry_BackToBackSections_BothAccepted()
+]]></system-out>
+</testcase>
+<testcase name="R1_02_RegularStudent_18Credits_OnBoundary_Accepted()" classname="R1_R6_Tests" time="0">
+<failure message="R1-02 Failed: 18 credits (on 18 limit) should be accepted ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R1-02 Failed: 18 credits (on 18 limit) should be accepted ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R1_R6_Tests.R1_02_RegularStudent_18Credits_OnBoundary_Accepted(R1_R6_Tests.java:40)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_02_RegularStudent_18Credits_OnBoundary_Accepted()]
+display-name: R1_02_RegularStudent_18Credits_OnBoundary_Accepted()
+]]></system-out>
+</testcase>
+<testcase name="R1_01_RegularStudent_17Credits_InsideBoundary_Accepted()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_01_RegularStudent_17Credits_InsideBoundary_Accepted()]
+display-name: R1_01_RegularStudent_17Credits_InsideBoundary_Accepted()
+]]></system-out>
+</testcase>
+<testcase name="R2_12_TwoPrerequisites_FirstPassedSecondGradeF_Refused()" classname="R2_Tests" time="0">
+<failure message="R2-12: second prerequisite failed (F, added test data) ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R2-12: second prerequisite failed (F, added test data) ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R2_Tests.R2_12_TwoPrerequisites_FirstPassedSecondGradeF_Refused(R2_Tests.java:131)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_12_TwoPrerequisites_FirstPassedSecondGradeF_Refused()]
+display-name: R2_12_TwoPrerequisites_FirstPassedSecondGradeF_Refused()
+]]></system-out>
+</testcase>
+<testcase name="R1_14_GraduatingStudent_21Credits_OnBoundary_Accepted()" classname="R1_R6_Tests" time="0">
+<failure message="R1-14 Failed: 21 credits (on 21 limit) should be accepted ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R1-14 Failed: 21 credits (on 21 limit) should be accepted ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R1_R6_Tests.R1_14_GraduatingStudent_21Credits_OnBoundary_Accepted(R1_R6_Tests.java:130)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_14_GraduatingStudent_21Credits_OnBoundary_Accepted()]
+display-name: R1_14_GraduatingStudent_21Credits_OnBoundary_Accepted()
+]]></system-out>
+</testcase>
+<testcase name="E2E_07_Add_SecondPrerequisiteMissing_Rejected()" classname="E2E_Tests" time="0.236">
+<failure message="E2E-07: CS1242 is missing, the add must be rejected (R2.1) ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-07: CS1242 is missing, the add must be rejected (R2.1) ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at E2E_Tests.E2E_07_Add_SecondPrerequisiteMissing_Rejected(E2E_Tests.java:179)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:E2E_Tests]/[method:E2E_07_Add_SecondPrerequisiteMissing_Rejected()]
+display-name: E2E_07_Add_SecondPrerequisiteMissing_Rejected()
+]]></system-out>
+</testcase>
+<testcase name="R4_08_EndsOneMinuteBeforeStart_NoConflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_08_EndsOneMinuteBeforeStart_NoConflict()]
+display-name: R4_08_EndsOneMinuteBeforeStart_NoConflict()
+]]></system-out>
+</testcase>
+<testcase name="R1_10_NotGraduating_112CreditsCompleted_OutsideBoundary_GetsLimit18()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_10_NotGraduating_112CreditsCompleted_OutsideBoundary_GetsLimit18()]
+display-name: R1_10_NotGraduating_112CreditsCompleted_OutsideBoundary_GetsLimit18()
+]]></system-out>
+</testcase>
+<testcase name="R4_16_EmptySchedule_NoConflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_16_EmptySchedule_NoConflict()]
+display-name: R4_16_EmptySchedule_NoConflict()
+]]></system-out>
+</testcase>
+<testcase name="R1_05_GpaBoundary_2_00_OnThreshold_GetsLimit18()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_05_GpaBoundary_2_00_OnThreshold_GetsLimit18()]
+display-name: R1_05_GpaBoundary_2_00_OnThreshold_GetsLimit18()
+]]></system-out>
+</testcase>
+<testcase name="E2E_03_FullSection_SeatFreedByDrop_IsImmediatelyAvailableToNextStudent()" classname="E2E_Tests" time="0.015">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:E2E_Tests]/[method:E2E_03_FullSection_SeatFreedByDrop_IsImmediatelyAvailableToNextStudent()]
+display-name: E2E_03_FullSection_SeatFreedByDrop_IsImmediatelyAvailableToNextStudent()
+]]></system-out>
+</testcase>
+<testcase name="R4_18_Registry_OverlappingSections_SecondRejectedAsTimeConflict()" classname="R4_Tests" time="0.007">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_18_Registry_OverlappingSections_SecondRejectedAsTimeConflict()]
+display-name: R4_18_Registry_OverlappingSections_SecondRejectedAsTimeConflict()
+]]></system-out>
+</testcase>
+<testcase name="R2_16_MissingList_NamesOnlyTheMissingPrerequisite()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_16_MissingList_NamesOnlyTheMissingPrerequisite()]
+display-name: R2_16_MissingList_NamesOnlyTheMissingPrerequisite()
+]]></system-out>
+</testcase>
+<testcase name="R6_02_CourseFailedWithF_Allowed()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R6_02_CourseFailedWithF_Allowed()]
+display-name: R6_02_CourseFailedWithF_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="R2_06_GradeA_TopOfScale_Allowed()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_06_GradeA_TopOfScale_Allowed()]
+display-name: R2_06_GradeA_TopOfScale_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="R4_04_StartsOneMinuteAfterEnd_NoConflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_04_StartsOneMinuteAfterEnd_NoConflict()]
+display-name: R4_04_StartsOneMinuteAfterEnd_NoConflict()
+]]></system-out>
+</testcase>
+<testcase name="R6_07_CoursePassedWithA_Blocked()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R6_07_CoursePassedWithA_Blocked()]
+display-name: R6_07_CoursePassedWithA_Blocked()
+]]></system-out>
+</testcase>
+<testcase name="R1_06_GpaBoundary_2_01_OutsideWarning_GetsLimit18()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_06_GpaBoundary_2_01_OutsideWarning_GetsLimit18()]
+display-name: R1_06_GpaBoundary_2_01_OutsideWarning_GetsLimit18()
+]]></system-out>
+</testcase>
+<testcase name="R1_09_WarningStudent_13Credits_OutsideBoundary_Rejected()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_09_WarningStudent_13Credits_OutsideBoundary_Rejected()]
+display-name: R1_09_WarningStudent_13Credits_OutsideBoundary_Rejected()
+]]></system-out>
+</testcase>
+<testcase name="aStudentWhoHasNotTakenThePrerequisiteIsRefused()" classname="RegistrationRulesTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:RegistrationRulesTest]/[method:aStudentWhoHasNotTakenThePrerequisiteIsRefused()]
+display-name: aStudentWhoHasNotTakenThePrerequisiteIsRefused()
+]]></system-out>
+</testcase>
+<testcase name="R2_04_GradeD_LowestPass_Allowed()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_04_GradeD_LowestPass_Allowed()]
+display-name: R2_04_GradeD_LowestPass_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="R4_11_SecondInsideFirst_Conflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_11_SecondInsideFirst_Conflict()]
+display-name: R4_11_SecondInsideFirst_Conflict()
+]]></system-out>
+</testcase>
+<testcase name="R4_09_EndsOneMinuteAfterStart_Conflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_09_EndsOneMinuteAfterStart_Conflict()]
+display-name: R4_09_EndsOneMinuteAfterStart_Conflict()
+]]></system-out>
+</testcase>
+<testcase name="R2_15_ThreePrerequisites_AllPassed_Allowed()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_15_ThreePrerequisites_AllPassed_Allowed()]
+display-name: R2_15_ThreePrerequisites_AllPassed_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="R1_04_GpaBoundary_1_99_InsideWarning_GetsLimit12()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_04_GpaBoundary_1_99_InsideWarning_GetsLimit12()]
+display-name: R1_04_GpaBoundary_1_99_InsideWarning_GetsLimit12()
+]]></system-out>
+</testcase>
+<testcase name="R1_11_Graduating_113CreditsCompleted_OnBoundary_GetsLimit21()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_11_Graduating_113CreditsCompleted_OnBoundary_GetsLimit21()]
+display-name: R1_11_Graduating_113CreditsCompleted_OnBoundary_GetsLimit21()
+]]></system-out>
+</testcase>
+<testcase name="E2E_02_AddDropAdd_SameStudent_SeatReturnedAndSectionAddableAgain()" classname="E2E_Tests" time="0.012">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:E2E_Tests]/[method:E2E_02_AddDropAdd_SameStudent_SeatReturnedAndSectionAddableAgain()]
+display-name: E2E_02_AddDropAdd_SameStudent_SeatReturnedAndSectionAddableAgain()
+]]></system-out>
+</testcase>
+<testcase name="R6_08_RegistryRegister_BlocksRepeatForGradeC()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R6_08_RegistryRegister_BlocksRepeatForGradeC()]
+display-name: R6_08_RegistryRegister_BlocksRepeatForGradeC()
+]]></system-out>
+</testcase>
+<testcase name="R1_03_RegularStudent_19Credits_OutsideBoundary_Rejected()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_03_RegularStudent_19Credits_OutsideBoundary_Rejected()]
+display-name: R1_03_RegularStudent_19Credits_OutsideBoundary_Rejected()
+]]></system-out>
+</testcase>
+<testcase name="R2_13_TwoPrerequisites_SecondOnPassMarkD_Allowed()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_13_TwoPrerequisites_SecondOnPassMarkD_Allowed()]
+display-name: R2_13_TwoPrerequisites_SecondOnPassMarkD_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="R2_19_Registry_FirstPrerequisiteMissing_RejectedAsPrerequisite()" classname="R2_Tests" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_19_Registry_FirstPrerequisiteMissing_RejectedAsPrerequisite()]
+display-name: R2_19_Registry_FirstPrerequisiteMissing_RejectedAsPrerequisite()
+]]></system-out>
+</testcase>
+<testcase name="R2_08_TwoPrerequisites_BothPassed_Allowed()" classname="R2_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_08_TwoPrerequisites_BothPassed_Allowed()]
+display-name: R2_08_TwoPrerequisites_BothPassed_Allowed()
+]]></system-out>
+</testcase>
+<testcase name="R4_06_StartsOneMinuteBeforeEnd_Conflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_06_StartsOneMinuteBeforeEnd_Conflict()]
+display-name: R4_06_StartsOneMinuteBeforeEnd_Conflict()
+]]></system-out>
+</testcase>
+<testcase name="R4_03_SameDay_GapBefore_NoConflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_03_SameDay_GapBefore_NoConflict()]
+display-name: R4_03_SameDay_GapBefore_NoConflict()
+]]></system-out>
+</testcase>
+<testcase name="R2_14_ThreePrerequisites_LastMissing_Refused()" classname="R2_Tests" time="0.002">
+<failure message="R2-14: IS1337 (the third prerequisite) is missing ==&gt; expected: &lt;false&gt; but was: &lt;true&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: R2-14: IS1337 (the third prerequisite) is missing ==> expected: <false> but was: <true>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertFalse.failNotFalse(AssertFalse.java:63)
+	at org.junit.jupiter.api.AssertFalse.assertFalse(AssertFalse.java:36)
+	at org.junit.jupiter.api.Assertions.assertFalse(Assertions.java:239)
+	at R2_Tests.R2_14_ThreePrerequisites_LastMissing_Refused(R2_Tests.java:145)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R2_Tests]/[method:R2_14_ThreePrerequisites_LastMissing_Refused()]
+display-name: R2_14_ThreePrerequisites_LastMissing_Refused()
+]]></system-out>
+</testcase>
+<testcase name="sectionsOnDifferentDaysDoNotClash()" classname="RegistrationRulesTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:RegistrationRulesTest]/[method:sectionsOnDifferentDaysDoNotClash()]
+display-name: sectionsOnDifferentDaysDoNotClash()
+]]></system-out>
+</testcase>
+<testcase name="R4_01_DifferentDaySameTime_NoConflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_01_DifferentDaySameTime_NoConflict()]
+display-name: R4_01_DifferentDaySameTime_NoConflict()
+]]></system-out>
+</testcase>
+<testcase name="E2E_08_Rejection_MessageTellsStudentWhatIsMissing()" classname="E2E_Tests" time="0.007">
+<failure message="E2E-08: N1 requires the message to say which requirement was not met, but the screen shows: 'Registration failed.' ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: E2E-08: N1 requires the message to say which requirement was not met, but the screen shows: 'Registration failed.' ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at E2E_Tests.E2E_08_Rejection_MessageTellsStudentWhatIsMissing(E2E_Tests.java:190)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></failure>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:E2E_Tests]/[method:E2E_08_Rejection_MessageTellsStudentWhatIsMissing()]
+display-name: E2E_08_Rejection_MessageTellsStudentWhatIsMissing()
+]]></system-out>
+</testcase>
+<testcase name="R4_12_SecondContainsFirst_Conflict()" classname="R4_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R4_Tests]/[method:R4_12_SecondContainsFirst_Conflict()]
+display-name: R4_12_SecondContainsFirst_Conflict()
+]]></system-out>
+</testcase>
+<testcase name="R1_13_GraduatingStudent_20Credits_InsideBoundary_Accepted()" classname="R1_R6_Tests" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:R1_R6_Tests]/[method:R1_13_GraduatingStudent_20Credits_InsideBoundary_Accepted()]
+display-name: R1_13_GraduatingStudent_20Credits_InsideBoundary_Accepted()
+]]></system-out>
+</testcase>
+<testcase name="E2E_01_Add_ValidSection_AppearsInScheduleWithCredits()" classname="E2E_Tests" time="0.009">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:E2E_Tests]/[method:E2E_01_Add_ValidSection_AppearsInScheduleWithCredits()]
+display-name: E2E_01_Add_ValidSection_AppearsInScheduleWithCredits()
+]]></system-out>
+</testcase>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]
+display-name: JUnit Jupiter
+]]></system-out>
+</testsuite>
