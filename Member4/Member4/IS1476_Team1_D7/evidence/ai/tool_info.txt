@@ -1,3 +1,0 @@
-Tool: Claude (Anthropic)
-Model: Claude Sonnet 5.5
-Note: Added two import lines (registration.MeetingTime, registration.RegistrationRules) to compile. No other change.
