@@ -1,0 +1,9 @@
+rule,student,initial_schedule,target,fixture,expected_reason,actual,verdict
+R1,440103,empty,IS1476-01,"[[""courses.txt"", ""Software Quality and Experience|3"", ""Software Quality and Experience|13""]]",13 credits against warning limit 12,Registration failed.,FAIL
+R2,440105,empty,IS1474-01,[],missing IS1220 prerequisite,Registration failed.,FAIL
+R3,440101,empty,IS1476-01,"[[""sections.txt"", ""TUE 08:00-09:20|11"", ""TUE 08:00-09:20|30""]]",section full at 30/30,Registration failed.,FAIL
+R4,440101,IS1480-01,IS1478-02,[],overlaps IS1480-01 on Monday and Wednesday,Registration failed.,FAIL
+R5,440101,empty,IS1476-01,"[[""term.txt"", ""2026-08-30"", ""2026-09-04""]]",add deadline passed on 2026-09-03,Registration failed.,FAIL
+R6,440101,empty,IS1321-01,[],IS1321 already passed with B,Registration failed.,FAIL
+R7a,440101,IS1476-01,IS1476-01,[],already registered in this section,Registration failed.,FAIL
+R7b,440101,IS1476-01,IS1476-02,[],already registered in another section of IS1476,Registration failed.,FAIL
