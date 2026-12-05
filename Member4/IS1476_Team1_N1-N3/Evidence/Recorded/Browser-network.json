@@ -1,0 +1,302 @@
+[
+  {
+    "cycle": 1,
+    "action": "add",
+    "expected": "ok",
+    "ms": 72,
+    "notice": "Registered in IS1476-01 (IS1476).",
+    "redirects": 1,
+    "responseEnd": 58,
+    "loadEventStart": 61
+  },
+  {
+    "cycle": 1,
+    "action": "add",
+    "expected": "error",
+    "ms": 69,
+    "notice": "Registration failed.",
+    "redirects": 1,
+    "responseEnd": 52,
+    "loadEventStart": 55
+  },
+  {
+    "cycle": 1,
+    "action": "drop",
+    "expected": "ok",
+    "ms": 69,
+    "notice": "Dropped section IS1476-01.",
+    "redirects": 1,
+    "responseEnd": 54,
+    "loadEventStart": 57
+  },
+  {
+    "cycle": 2,
+    "action": "add",
+    "expected": "ok",
+    "ms": 71,
+    "notice": "Registered in IS1476-01 (IS1476).",
+    "redirects": 1,
+    "responseEnd": 56,
+    "loadEventStart": 59
+  },
+  {
+    "cycle": 2,
+    "action": "add",
+    "expected": "error",
+    "ms": 67,
+    "notice": "Registration failed.",
+    "redirects": 1,
+    "responseEnd": 53,
+    "loadEventStart": 56
+  },
+  {
+    "cycle": 2,
+    "action": "drop",
+    "expected": "ok",
+    "ms": 67,
+    "notice": "Dropped section IS1476-01.",
+    "redirects": 1,
+    "responseEnd": 52,
+    "loadEventStart": 55
+  },
+  {
+    "cycle": 3,
+    "action": "add",
+    "expected": "ok",
+    "ms": 72,
+    "notice": "Registered in IS1476-01 (IS1476).",
+    "redirects": 1,
+    "responseEnd": 57,
+    "loadEventStart": 60
+  },
+  {
+    "cycle": 3,
+    "action": "add",
+    "expected": "error",
+    "ms": 72,
+    "notice": "Registration failed.",
+    "redirects": 1,
+    "responseEnd": 55,
+    "loadEventStart": 58
+  },
+  {
+    "cycle": 3,
+    "action": "drop",
+    "expected": "ok",
+    "ms": 73,
+    "notice": "Dropped section IS1476-01.",
+    "redirects": 1,
+    "responseEnd": 58,
+    "loadEventStart": 61
+  },
+  {
+    "cycle": 4,
+    "action": "add",
+    "expected": "ok",
+    "ms": 71,
+    "notice": "Registered in IS1476-01 (IS1476).",
+    "redirects": 1,
+    "responseEnd": 54,
+    "loadEventStart": 57
+  },
+  {
+    "cycle": 4,
+    "action": "add",
+    "expected": "error",
+    "ms": 68,
+    "notice": "Registration failed.",
+    "redirects": 1,
+    "responseEnd": 52,
+    "loadEventStart": 56
+  },
+  {
+    "cycle": 4,
+    "action": "drop",
+    "expected": "ok",
+    "ms": 66,
+    "notice": "Dropped section IS1476-01.",
+    "redirects": 1,
+    "responseEnd": 52,
+    "loadEventStart": 55
+  },
+  {
+    "cycle": 5,
+    "action": "add",
+    "expected": "ok",
+    "ms": 71,
+    "notice": "Registered in IS1476-01 (IS1476).",
+    "redirects": 1,
+    "responseEnd": 55,
+    "loadEventStart": 58
+  },
+  {
+    "cycle": 5,
+    "action": "add",
+    "expected": "error",
+    "ms": 67,
+    "notice": "Registration failed.",
+    "redirects": 1,
+    "responseEnd": 52,
+    "loadEventStart": 56
+  },
+  {
+    "cycle": 5,
+    "action": "drop",
+    "expected": "ok",
+    "ms": 67,
+    "notice": "Dropped section IS1476-01.",
+    "redirects": 1,
+    "responseEnd": 52,
+    "loadEventStart": 55
+  },
+  {
+    "cycle": 6,
+    "action": "add",
+    "expected": "ok",
+    "ms": 75,
+    "notice": "Registered in IS1476-01 (IS1476).",
+    "redirects": 1,
+    "responseEnd": 59,
+    "loadEventStart": 62
+  },
+  {
+    "cycle": 6,
+    "action": "add",
+    "expected": "error",
+    "ms": 69,
+    "notice": "Registration failed.",
+    "redirects": 1,
+    "responseEnd": 55,
+    "loadEventStart": 58
+  },
+  {
+    "cycle": 6,
+    "action": "drop",
+    "expected": "ok",
+    "ms": 70,
+    "notice": "Dropped section IS1476-01.",
+    "redirects": 1,
+    "responseEnd": 54,
+    "loadEventStart": 57
+  },
+  {
+    "cycle": 7,
+    "action": "add",
+    "expected": "ok",
+    "ms": 68,
+    "notice": "Registered in IS1476-01 (IS1476).",
+    "redirects": 1,
+    "responseEnd": 52,
+    "loadEventStart": 55
+  },
+  {
+    "cycle": 7,
+    "action": "add",
+    "expected": "error",
+    "ms": 63,
+    "notice": "Registration failed.",
+    "redirects": 1,
+    "responseEnd": 50,
+    "loadEventStart": 53
+  },
+  {
+    "cycle": 7,
+    "action": "drop",
+    "expected": "ok",
+    "ms": 69,
+    "notice": "Dropped section IS1476-01.",
+    "redirects": 1,
+    "responseEnd": 54,
+    "loadEventStart": 57
+  },
+  {
+    "cycle": 8,
+    "action": "add",
+    "expected": "ok",
+    "ms": 71,
+    "notice": "Registered in IS1476-01 (IS1476).",
+    "redirects": 1,
+    "responseEnd": 56,
+    "loadEventStart": 59
+  },
+  {
+    "cycle": 8,
+    "action": "add",
+    "expected": "error",
+    "ms": 72,
+    "notice": "Registration failed.",
+    "redirects": 1,
+    "responseEnd": 57,
+    "loadEventStart": 60
+  },
+  {
+    "cycle": 8,
+    "action": "drop",
+    "expected": "ok",
+    "ms": 68,
+    "notice": "Dropped section IS1476-01.",
+    "redirects": 1,
+    "responseEnd": 53,
+    "loadEventStart": 57
+  },
+  {
+    "cycle": 9,
+    "action": "add",
+    "expected": "ok",
+    "ms": 72,
+    "notice": "Registered in IS1476-01 (IS1476).",
+    "redirects": 1,
+    "responseEnd": 54,
+    "loadEventStart": 58
+  },
+  {
+    "cycle": 9,
+    "action": "add",
+    "expected": "error",
+    "ms": 67,
+    "notice": "Registration failed.",
+    "redirects": 1,
+    "responseEnd": 52,
+    "loadEventStart": 56
+  },
+  {
+    "cycle": 9,
+    "action": "drop",
+    "expected": "ok",
+    "ms": 67,
+    "notice": "Dropped section IS1476-01.",
+    "redirects": 1,
+    "responseEnd": 52,
+    "loadEventStart": 56
+  },
+  {
+    "cycle": 10,
+    "action": "add",
+    "expected": "ok",
+    "ms": 65,
+    "notice": "Registered in IS1476-01 (IS1476).",
+    "redirects": 1,
+    "responseEnd": 51,
+    "loadEventStart": 55
+  },
+  {
+    "cycle": 10,
+    "action": "add",
+    "expected": "error",
+    "ms": 68,
+    "notice": "Registration failed.",
+    "redirects": 1,
+    "responseEnd": 53,
+    "loadEventStart": 56
+  },
+  {
+    "cycle": 10,
+    "action": "drop",
+    "expected": "ok",
+    "ms": 69,
+    "notice": "Dropped section IS1476-01.",
+    "redirects": 1,
+    "responseEnd": 53,
+    "loadEventStart": 57
+  }
+]

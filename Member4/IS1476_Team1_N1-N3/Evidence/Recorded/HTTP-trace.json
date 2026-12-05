@@ -1,0 +1,498 @@
+[
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440103",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440103&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440103&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440105",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440105&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440105&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1480-01+%28IS1480%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1480-01+%28IS1480%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/drop",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/drop",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/drop",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/drop",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/drop",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/drop",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/drop",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/drop",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/drop",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Registered+in+IS1476-01+%28IS1476%29.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/add",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=error&msg=Registration+failed.",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:18076/drop",
+    "status": 303,
+    "location": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01."
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:18076/student?id=440101&status=ok&msg=Dropped+section+IS1476-01.",
+    "status": 200
+  }
+]
